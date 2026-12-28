@@ -1,0 +1,24 @@
+# A small site to copy. From this folder: mkdocs serve
+site_name: Sample guide
+site_description: Shows what the Neutralino theme for MkDocs can do.
+theme:
+  name: neutralino
+  version: 1.0.0
+plugins:
+  - search
+  - neutralino-diagrams
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc: {permalink: "#"}
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed: {alternate_style: true}
+nav:
+  - Home: index.md
+  - Guide:
+      - Parts of a page: guide/parts.md
+      - More:
+          - A folded section: guide/more.md
